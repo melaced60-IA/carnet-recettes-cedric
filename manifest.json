@@ -1,0 +1,18 @@
+{
+  "name": "Le carnet de recettes de Cédric",
+  "short_name": "Mes recettes",
+  "description": "Mes recettes, mes améliorations et mes réussites",
+  "start_url": "/carnet-recettes-cedric/",
+  "scope": "/carnet-recettes-cedric/",
+  "display": "standalone",
+  "background_color": "#f7f5ee",
+  "theme_color": "#315d48",
+  "icons": [
+    {
+      "src": "icone-carnet.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
